@@ -1,0 +1,10 @@
+[
+  "[functions.game-config]",
+  "verify_jwt = false",
+  "",
+  "[functions.verify-deposit]",
+  "verify_jwt = false",
+  "",
+  "[functions.process-withdrawals]",
+  "verify_jwt = false"
+]
