@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/AuthScreen.tsx","./src/components/GameShell.tsx","./src/components/tabs/GigsTab.tsx","./src/components/tabs/ShopTab.tsx","./src/components/tabs/StudioTab.tsx","./src/components/tabs/WalletTab.tsx","./src/lib/format.ts","./src/lib/supabase.ts","./src/lib/types.ts"],"version":"5.9.3"}
